@@ -1,0 +1,23 @@
+version: 5.4.2
+
+
+
+
+services:
+  demo:
+    image: localhost/slflatpak-builder:latest
+    container_name: slflatpak-builder_demo
+
+
+    restart: always
+    tty: true
+    stdin_open: true
+
+
+    cap_add:
+      - SYS_ADMIN
+      - NET_ADMIN
+
+
+    security_opt:
+      - unmask=ALL
